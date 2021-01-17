@@ -1,0 +1,24 @@
+== Overview ==
+This is a applet and screensaver for Squeezebox Controller/Touch/Radio devices that switches continuously between different screen savers, it's very similar to the great Saver Switcher plugin available on the Classic/Boom players.
+
+== Installation ==
+# Goto '''Squeezebox Server Settings/Plugins''' and make sure the '''Show all 3rd party plugins''' checkbox is checked
+# On the Squeezebox Touch, Radio or Controller goto '''Settings/Advanced/Applet Installer''' and select to install Screen Switcher applet. 
+#* Please note that earlier versions of this applet will require you to also install the '''License Manager''' applet.
+#* Please note that earlier versions of this applet will require you to purchase a license.
+# After installation, activate the "Screen Switcher" or "Random" screensaver
+#* '''Screen Switcher''': Switch between the screen savers you have configured in the '''Settings/Screen/Screen Switcher Settings/*''' menus
+#* '''Random''': Switch between all available screen savers
+
+'''Note!'''
+* More information about how to purchase and activate the commercial license can be found through the [[License Manager plugin]]
+
+== Bugs and new features ==
+The current list of known bugs and wishes for new features can be found here:
+* http://code.google.com/p/erlandplugins/issues/list?q=label%3AApplet-ScreenSwitcher&can=2
+
+If you want to encourage future development of this plugin you should also consider making a donation or purchasing a license
+
+http://license.isaksson.info
+
+[[Category:SqueezeOS]]
